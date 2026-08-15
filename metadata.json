@@ -1,0 +1,6 @@
+{
+  "name": "AI Public Bus Complaint & Safety Assistant",
+  "description": "AI-powered public transportation safety monitoring, Tamil/English voice complaint assistant, computer vision evidence analysis, emergency SOS, interactive heatmaps, and transport authority dashboard.",
+  "requestFramePermissions": ["camera", "microphone", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
